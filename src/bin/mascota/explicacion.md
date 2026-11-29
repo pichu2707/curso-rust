@@ -13,3 +13,62 @@ Por ejemplo, si la entrada es Buddy, la salida debería ser:
 
 Welcome, Buddy!
 Recuerda que la estructura debe ser pública para poder usarse desde main.rs, pero los campos deben permanecer privados: solo se podrá acceder a ellos mediante los métodos que proporciones.
+
+## Desafio 2
+
+¡Ahora que tu mascota existe, es hora de darle la capacidad de comer! En este paso, agregarás un método feed que te permitirá cuidar del hambre de tu mascota.
+
+Basándote en tu módulo pet.rs existente, agrega un método feed que disminuya el nivel de hambre de la mascota. Al ser alimentada, el hambre de la mascota debe disminuir en 30, pero nunca debe bajar de 0. Después de alimentar, el método debe imprimir un mensaje que muestre que la mascota disfrutó su comida.
+
+También necesitarás un método getter hunger para que puedas verificar el nivel de hambre de la mascota desde fuera del módulo.
+
+En main.rs, leerás el nombre de la mascota y un valor de hambre inicial. Crea tu mascota, establece su hambre inicial, aliméntala una vez y luego muestra el nivel de hambre actualizado.
+
+La salida debe seguir este formato:
+
+{name} enjoyed the meal!
+Hunger: {hunger_level}
+Por ejemplo, si la entrada es:
+
+Buddy
+50
+La salida debe ser:
+
+Buddy enjoyed the meal!
+Hunger: 20
+Y si el hambre comienza en 20, alimentarla la llevaría a 0 (no negativo):
+
+Buddy enjoyed the meal!
+Hunger: 0
+Necesitarás agregar un método set_hunger para inicializar el hambre con fines de prueba, ya que el constructor new establece el hambre en 0 por defecto.
+
+## Desafio 3
+
+Tu mascota está alimentada y feliz: ¡ahora vamos a darle algo de ejercicio! En este paso, añadirás un método play que te permitirá interactuar con tu compañero virtual.
+
+Jugar con tu mascota debería costarle energía, pero también hacer que tenga más hambre. Cuando tu mascota juega, su energy disminuye en 20 y su hunger aumenta en 15. Sin embargo, la energía nunca debería bajar de 0, y el hambre nunca debería superar 100.
+
+También necesitarás un método getter energy para comprobar lo cansada que está tu mascota después de jugar.
+
+En tu main.rs, lee el nombre de la mascota junto con los valores iniciales de energía y hambre. Después de configurar tu mascota, llama a play una vez y muestra los niveles de energía y hambre.
+
+El método play debería imprimir un mensaje que muestre que tu mascota se divirtió:
+
+{name} had fun playing!
+Después, tu archivo principal debería mostrar las estadísticas:
+
+Energy: {energy_level}
+Hunger: {hunger_level}
+Por ejemplo, si la entrada es:
+
+Buddy
+50
+30
+La salida debería ser:
+
+Buddy had fun playing!
+Energy: 30
+Hunger: 45
+Si la energía comienza en 10, jugar la dejaría en 0 (no en un valor negativo). Si el hambre comienza en 90, jugar la limitaría a 100.
+
+Deberás añadir un método set_energy junto al método set_hunger existente para inicializar ambos valores para las pruebas.

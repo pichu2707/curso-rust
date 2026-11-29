@@ -24,4 +24,22 @@ impl Pet {
     pub fn name(&self) -> &String {
         &self.name
     }
+
+    pub fn hunger(&self) -> u32 {
+        self.hunger
+    }
+
+    pub fn set_hunger(&mut self, hunger: u32) {
+        self.hunger = hunger;
+    }
+
+    pub fn feed(&mut self) {
+        if self.hunger >= 30 {
+            self.hunger -= 30;
+        } else {
+            self.hunger = 0;
+        }
+
+        println!("{} enjoyed the meal!", self.name);
+    }
 }
