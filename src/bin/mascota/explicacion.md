@@ -72,3 +72,48 @@ Hunger: 45
 Si la energía comienza en 10, jugar la dejaría en 0 (no en un valor negativo). Si el hambre comienza en 90, jugar la limitaría a 100.
 
 Deberás añadir un método set_energy junto al método set_hunger existente para inicializar ambos valores para las pruebas.
+
+## Desafio 4
+
+¡Tu mascota virtual avanza muy bien! Ahora vamos a darle la capacidad de informar sobre cómo se siente. En este paso, añadirás un método status que proporciona una descripción completa del estado actual de tu mascota.
+
+El informe de estado debe describir la condición de tu mascota según sus niveles de energía y hambre. Tu mascota puede estar de distintos ánimos dependiendo de lo bien que la hayas cuidado:
+
+Si la energía es 50 o superior Y el hambre es 50 o inferior, tu mascota está feliz
+De lo contrario, tu mascota está cansada
+Añade un método status a tu Pet que reciba &self e imprima un informe de estado completo que muestre el nombre, la energía, el hambre y el estado de ánimo de la mascota.
+
+El informe de estado debe seguir este formato exacto:
+
+--- Status Report ---
+Name: {name}
+Energy: {energy}
+Hunger: {hunger}
+Mood: {mood}
+En tu main.rs, lee el nombre, la energía y los valores de hambre de la mascota, configura tu mascota con esos valores y, después, llama al método status para mostrar el informe.
+
+Por ejemplo, si la entrada es:
+
+Buddy
+70
+30
+La salida debe ser:
+
+--- Status Report ---
+Name: Buddy
+Energy: 70
+Hunger: 30
+Mood: happy
+Y si la entrada es:
+
+Max
+40
+60
+La salida debe ser:
+
+--- Status Report ---
+Name: Max
+Energy: 40
+Hunger: 60
+Mood: tired
+¡Este método te ofrece una forma rápida de comprobar el bienestar de tu mascota en cualquier momento!
