@@ -117,3 +117,42 @@ Energy: 40
 Hunger: 60
 Mood: tired
 ¡Este método te ofrece una forma rápida de comprobar el bienestar de tu mascota en cualquier momento!
+
+## Desafio 5
+
+¡Felicidades por construir tu mascota virtual! En este último paso, reúnes todo simulando una sesión completa de interacción con tu mascota, para que cada método que escribiste funcione junto a los demás.
+
+Tu módulo pet.rs se te proporciona completo: new, los getters, set_energy, set_hunger, feed, play y status. Solo escribirás main.rs.
+
+Recibirás tres entradas, las mismas tres que en los pasos anteriores:
+
+El nombre de la mascota
+La energía con la que comienza la mascota
+El hambre con la que comienza la mascota
+En main.rs, realiza esta secuencia:
+
+Crea la mascota con el nombre indicado y después establece su energía y hambre a partir de la entrada
+Muestra el informe de estado
+Juega con tu mascota dos veces
+Alimenta a tu mascota una vez
+Imprime la línea separadora --- After Activities ---
+Vuelve a mostrar el informe de estado
+Recuerda cómo cambian las estadísticas: jugar cuesta 20 de energía y añade 15 de hambre, alimentar resta 30 al hambre, la energía nunca baja de 0 y el hambre nunca sube de 100. El estado de ánimo es happy cuando la energía es 50 o más y el hambre es 50 o menos, y es tired en cualquier otro caso, por lo que una mascota puede comenzar feliz y terminar la sesión cansada.
+
+Por ejemplo, con las entradas Luna, 50 y 50:
+
+--- Status Report ---
+Name: Luna
+Energy: 50
+Hunger: 50
+Mood: happy
+Luna had fun playing!
+Luna had fun playing!
+Luna enjoyed the meal!
+--- After Activities ---
+--- Status Report ---
+Name: Luna
+Energy: 10
+Hunger: 50
+Mood: tired
+Este último desafío muestra el sistema completo de mascota virtual que has construido: un módulo con campos privados, getters, setters y métodos que funcionan juntos como una sesión interactiva.
