@@ -7,3 +7,8 @@
 # Skill registry (generated locally)
 .atl/
 .lzr/
+
+# Compiled executables left outside target/
+/repasoFuncionValidacion
+/desafioBucleMejorado
+/src/bin/*/main
