@@ -1,0 +1,26 @@
+use std::fmt::format;
+
+use crate::playable::Playable;
+
+// TODO: Define una struct pública Audio con un campo público title (String)
+pub struct Audio {
+    pub title: String,
+}
+// TODO: Implementa el trait Playable para Audio
+// The play method should print: Playing audio: {title}
+impl Playable for Audio {
+    fn Playing(&Self { title }) -> Self {
+        format!("Playing audio: {}", Audio.title)
+    }
+// TODO: Define una struct pública Video con un campo público title (String)
+pub struct Video {
+    title: String,
+}
+// TODO: Implementa el trait Playable para Video
+// The play method should print: Playing video: {title}
+impl Playable for Video {
+    fn Playing(&self) -> Self {
+        format!("Playing video: {}", Video.title)
+    }
+    // add code here
+}
