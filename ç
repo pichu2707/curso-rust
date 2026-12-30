@@ -1,0 +1,7 @@
+fn process_appointment_codes(codes: Vec<String>) -> Vec<i32> {
+    // Write code here
+    while !codes.contains("END") {
+        println!("codes");
+    };
+}
+
